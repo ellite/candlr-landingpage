@@ -72,7 +72,15 @@
       font-weight: 700;
       font-size: 1.1rem;
     }
-    .nav-logo img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-logo img { height: 28px; width: auto; }
+    .nav-wordmark {
+      display: inline-block;
+      height: 18px;
+      width: 72px;
+      background-color: currentColor;
+      mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+      -webkit-mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+    }
 
     .nav-links { display: flex; align-items: center; gap: 1rem; }
 
@@ -438,7 +446,15 @@
       font-weight: 700;
       font-size: .95rem;
     }
-    .footer-logo img { width: 22px; height: 22px; border-radius: 5px; }
+    .footer-logo img { height: 22px; width: auto; }
+    .footer-wordmark {
+      display: inline-block;
+      height: 14px;
+      width: 58px;
+      background-color: currentColor;
+      mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+      -webkit-mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+    }
 
     .footer-links {
       display: flex;
@@ -481,8 +497,8 @@
   <!-- Nav -->
   <nav>
     <a href="#" class="nav-logo">
-      <img src="images/icon-192.png" alt="Candlr" />
-      Candlr
+      <img src="images/symbol-v2.png" alt="Candlr" />
+      <span class="nav-wordmark" aria-label="Candlr"></span>
     </a>
     <div class="nav-links">
       <a href="#features" class="btn btn-ghost">Features</a>
@@ -650,8 +666,8 @@
   <!-- Footer -->
   <footer>
     <div class="footer-logo">
-      <img src="images/icon-192.png" alt="Candlr" />
-      Candlr
+      <img src="images/symbol-v2.png" alt="Candlr" />
+      <span class="footer-wordmark" aria-label="Candlr"></span>
     </div>
     <div class="footer-links">
       <a href="https://github.com/ellite/candlr" target="_blank" rel="noopener noreferrer">GitHub</a>
