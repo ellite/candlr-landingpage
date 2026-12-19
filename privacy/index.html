@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Candlr for Android</title>
+  <meta name="description" content="Privacy policy for Candlr for Android, the Android app for the Candlr self-hosted birthday calendar." />
+  <meta name="author" content="Candlr" />
+  <meta name="robots" content="index, follow" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#09090b" />
+
+  <link rel="canonical" href="https://candlr.henrique.pt/privacy/" />
+  <link rel="icon" href="/images/favicon-v4.png" />
+  <script defer src="https://umami.henrique.pt/script.js" data-website-id="d0020b1f-a4f1-4941-a572-ea8d3f5d9dc9"></script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #09090b;
+      --bg-card:   #18181b;
+      --border:    #27272a;
+      --text:      #f4f4f5;
+      --muted:     #a1a1aa;
+      --dim:       #52525b;
+      --accent:    #e11d48;
+      --accent-2:  #f43f5e;
+      --accent-lit:#fb7185;
+      --radius:    12px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Nav ─────────────────────────────────────────── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1.5rem, 5vw, 5rem);
+      height: 64px;
+      background: rgba(9,9,11,.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .nav-logo img { height: 28px; width: auto; }
+    .nav-wordmark {
+      display: inline-block;
+      height: 18px;
+      width: 72px;
+      background-color: currentColor;
+      mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+      -webkit-mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+    }
+
+    .nav-links { display: flex; align-items: center; gap: 1rem; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .45rem 1.1rem;
+      border-radius: 8px;
+      font-size: .875rem;
+      font-weight: 600;
+      transition: opacity .15s, transform .15s;
+      cursor: pointer;
+    }
+    .btn:hover { opacity: .85; transform: translateY(-1px); }
+    .btn-ghost { color: var(--muted); }
+    .btn-ghost:hover { color: var(--text); opacity: 1; }
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    /* ── Footer ──────────────────────────────────────── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem clamp(1.5rem, 5vw, 5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      font-weight: 700;
+      font-size: .95rem;
+    }
+    .footer-logo img { height: 22px; width: auto; }
+    .footer-wordmark {
+      display: inline-block;
+      height: 14px;
+      width: 58px;
+      background-color: currentColor;
+      mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+      -webkit-mask: url(images/wordmark-v2.png) 50% / contain no-repeat;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .footer-links a {
+      font-size: .825rem;
+      color: var(--dim);
+      transition: color .15s;
+    }
+    .footer-links a:hover { color: var(--muted); }
+
+    .footer-right {
+      font-size: .8rem;
+      color: var(--dim);
+    }
+
+    /* ── Policy ──────────────────────────────────────── */
+    .policy { max-width: 760px; margin: 0 auto; padding: clamp(3rem, 8vw, 5rem) 1.5rem 4rem; }
+    .policy h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 800; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 .5rem; }
+    .policy h1 span { background: linear-gradient(135deg, #fb7185 0%, #f97316 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .policy h2 { font-size: 1.35rem; font-weight: 800; letter-spacing: -.02em; margin: 2.5rem 0 .75rem; }
+    .policy p, .policy ul { color: var(--muted); margin-bottom: .9rem; }
+    .policy ul { padding-left: 1.3rem; }
+    .policy li { margin-bottom: .4rem; }
+    .policy strong { color: var(--text); }
+    .policy a { color: var(--accent-lit); text-decoration: underline; text-underline-offset: 2px; }
+    .policy a:hover { color: var(--text); }
+    .policy code { background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px; padding: .1rem .4rem; font-size: .875em; color: var(--text); }
+    .policy .meta { color: var(--dim); font-size: .9rem; margin-bottom: 1.75rem; }
+    .policy .summary { background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 1.1rem 1.25rem .4rem; }
+    .table-wrap { overflow-x: auto; margin-bottom: 1rem; border: 1px solid var(--border); border-radius: var(--radius); }
+    .policy table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+    .policy th, .policy td { padding: .7rem .9rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--border); color: var(--muted); }
+    .policy tr:last-child td { border-bottom: none; }
+    .policy th { background: var(--bg-card); color: var(--text); font-weight: 700; }
+    .policy-back { display: inline-block; margin-top: 2rem; }
+
+    @media (max-width: 768px) {
+      footer { flex-direction: column; text-align: center; }
+      .footer-links { justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="/" class="nav-logo">
+      <img src="/images/symbol-v2.png" alt="Candlr" />
+      <span class="nav-wordmark" aria-label="Candlr"></span>
+    </a>
+    <div class="nav-links">
+      <a href="https://github.com/ellite/candlr" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+        GitHub
+      </a>
+    </div>
+  </nav>
+
+  <main class="policy">
+    <h1>Privacy Policy: <span>Candlr for Android</span></h1>
+    <p class="meta">Last updated: December 19, 2026</p>
+
+    <h2>Summary</h2>
+    <div class="summary">
+      <ul>
+        <li>Your data stays on your device or on your own Candlr server.</li>
+        <li>No analytics, no ads, no tracking inside the app.</li>
+        <li>Nothing is sold or shared by the developer.</li>
+      </ul>
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Candlr for Android is the Android app for <a href="https://github.com/ellite/candlr" target="_blank" rel="noopener noreferrer">Candlr</a>, the open-source, self-hosted birthday calendar. It is developed by Henrique Ribeiro (<a href="https://henrique.pt">henrique.pt</a>). There are no accounts with the developer.</p>
+
+    <h2>What the app stores</h2>
+    <p>The app works in two modes. The data involved can include contact names, photos and notes, birthdays, anniversaries and other recurring dates, and your reminder settings.</p>
+    <ul>
+      <li><strong>Standalone mode:</strong> all your data is stored only on your device, in the app's private storage. The developer receives nothing and runs no server for the app.</li>
+      <li><strong>Connected mode:</strong> the app exchanges your data with your own Candlr server and keeps a local copy on your device so it works smoothly (see the next section).</li>
+    </ul>
+    <p>There are no accounts with the developer.</p>
+
+    <h2>Connected mode and your server</h2>
+    <p>In connected mode you enter the address of your own self-hosted Candlr server and sign in, with a local account or through your OIDC / SSO provider. The app then sends and receives data with that server.</p>
+    <ul>
+      <li>The server is run by you or whoever hosts it, not by the developer. Its privacy and security are their responsibility.</li>
+      <li>The app stores your session credentials on your device. Your password is not stored.</li>
+      <li>If you connect to a server over plain http (for example, on a home network), traffic is not encrypted. Use HTTPS whenever you can.</li>
+    </ul>
+
+    <h2>Services the app may contact</h2>
+    <p>The app uses the INTERNET permission to contact the services below, and only when you use the matching feature. In standalone mode it contacts none of them except photo URLs you add. Like any web request, these services can see your device's IP address. The developer does not receive any of this.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Service</th><th>Why</th><th>What is sent</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Your own Candlr server</td>
+            <td>Connected mode only</td>
+            <td>Your data and sign-in details</td>
+          </tr>
+          <tr>
+            <td>Your OIDC / SSO provider (optional)</td>
+            <td>Signing in to your server through single sign-on</td>
+            <td>Standard sign-in requests handled by the provider</td>
+          </tr>
+          <tr>
+            <td>Photo URLs you add</td>
+            <td>Showing a contact photo that you pasted as a link</td>
+            <td>A standard download request to the image's host</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>In connected mode, reminders through email, ntfy, Discord, Telegram or Pushover are sent by your server, not by the app, and are subject to those providers' own privacy policies. The app contains no analytics, advertising or crash-reporting tools, and no third-party SDKs that collect data.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>INTERNET:</strong> to contact the services listed above (not needed for standalone use, apart from photo URLs).</li>
+      <li><strong>POST_NOTIFICATIONS:</strong> used for reminders about upcoming birthdays and anniversaries. In standalone mode they are scheduled locally on your device; there is no push service run by the developer.</li>
+      <li><strong>Camera / photos (optional):</strong> only if you choose to set a contact photo from your device. Access happens through Android's system picker, only where you choose.</li>
+    </ul>
+
+    <h2>Backup and deleting data</h2>
+    <ul>
+      <li><strong>Backup:</strong> if device backup is turned on, Android's own backup (Google) may include the app's local data. This is controlled by your device settings and Google's policy, not by the developer.</li>
+      <li><strong>Standalone mode:</strong> clearing the app's data or uninstalling the app removes everything.</li>
+      <li><strong>Connected mode:</strong> data on the server is managed on the server; delete it in Candlr or ask whoever runs the server. The local copy is removed by signing out, clearing the app's data or uninstalling.</li>
+    </ul>
+
+    <h2>This website</h2>
+    <p>This website (candlr.henrique.pt) uses a self-hosted <a href="https://umami.is" target="_blank" rel="noopener noreferrer">Umami</a> instance for basic, cookie-free visit statistics. It is not part of the app.</p>
+
+    <h2>Children</h2>
+    <p>The app is not directed at children and collects no personal data from anyone.</p>
+
+    <h2>Security</h2>
+    <p>Your data and any session credentials are stored in Android's app-private storage on your device. Data in transit is protected when HTTPS is used.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the update will be posted on this page with a new date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Email <a href="mailto:developer@henrique.pt">developer@henrique.pt</a>.</p>
+
+    <a class="policy-back" href="/">&larr; candlr.henrique.pt</a>
+  </main>
+
+  <footer>
+    <div class="footer-logo">
+      <img src="/images/symbol-v2.png" alt="Candlr" />
+      <span class="footer-wordmark" aria-label="Candlr"></span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/ellite/candlr" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/ellite/candlr/issues" target="_blank" rel="noopener noreferrer">Issues</a>
+      <a href="https://github.com/ellite/candlr/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+      <a href="https://henrique.pt" target="_blank" rel="noopener noreferrer">Author</a>
+    </div>
+    <p class="footer-right">Built with ♥ for self-hosters.</p>
+  </footer>
+
+</body>
+</html>
